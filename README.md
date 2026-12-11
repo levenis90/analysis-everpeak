@@ -20,3 +20,7 @@ Explorar datos de ventas para identificar patrones de compra, valores atípicos 
 ## Estado del proyecto
 
 En construcción. El notebook está disponible como material de referencia para continuar las prácticas.
+
+## Abrir el notebook en Google Colab
+
+[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/levenis90/analysis-everpeak/blob/main/everpeak_analysis.ipynb)
